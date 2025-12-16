@@ -47,3 +47,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Proyecto Actividad 2 - Programación II
+Add student registry activity
